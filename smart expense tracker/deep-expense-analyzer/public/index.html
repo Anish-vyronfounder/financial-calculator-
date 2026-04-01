@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Expense Intelligence</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <h2>💰 FinTrack</h2>
+    <p>Dashboard</p>
+    <p>Analytics</p>
+    <p>History</p>
+  </aside>
+
+  <main class="main">
+
+    <h1>Financial Dashboard</h1>
+
+    <div class="controls">
+      <input id="income" placeholder="Enter Income">
+      <button onclick="setIncome()">Set Income</button>
+
+      <input id="amount" placeholder="Amount">
+      <select id="category">
+        <option>Food</option>
+        <option>Travel</option>
+        <option>Shopping</option>
+        <option>Bills</option>
+        <option>Entertainment</option>
+      </select>
+
+      <button onclick="addExpense()">Add Expense</button>
+    </div>
+
+    <div class="cards">
+      <div class="card" id="total"></div>
+      <div class="card" id="remaining"></div>
+      <div class="card" id="burn"></div>
+      <div class="card" id="days"></div>
+    </div>
+
+    <div class="grid">
+
+      <div class="panel">
+        <h3>Insights</h3>
+        <div id="insights"></div>
+      </div>
+
+      <div class="panel">
+        <h3>Categories</h3>
+        <ul id="categories"></ul>
+      </div>
+
+    </div>
+
+    <div class="panel">
+      <h3>Expense History</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>₹</th>
+            <th>Category</th>
+            <th>Date</th>
+          </tr>
+        </thead>
+        <tbody id="history"></tbody>
+      </table>
+    </div>
+
+    <button class="analyze" onclick="getAnalysis()">Analyze</button>
+
+  </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
